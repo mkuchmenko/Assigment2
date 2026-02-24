@@ -1,7 +1,7 @@
 {
     "type": "FeatureCollection",
     "metadata": {
-        "generated": 1771937391000,
+        "generated": 1771937770000,
         "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.geojson",
         "title": "USGS All Earthquakes, Past Month",
         "status": 200,
@@ -2332,10 +2332,10 @@
         {
             "type": "Feature",
             "properties": {
-                "mag": 2.2,
+                "mag": 2.1,
                 "place": "57 km S of Whites City, New Mexico",
-                "time": 1771909250981,
-                "updated": 1771912821166,
+                "time": 1771909251283,
+                "updated": 1771937662547,
                 "tz": null,
                 "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026dvneuh",
                 "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/tx2026dvneuh.geojson",
@@ -2343,28 +2343,28 @@
                 "cdi": null,
                 "mmi": null,
                 "alert": null,
-                "status": "automatic",
+                "status": "reviewed",
                 "tsunami": 0,
-                "sig": 74,
+                "sig": 68,
                 "net": "tx",
                 "code": "2026dvneuh",
                 "ids": ",tx2026dvneuh,",
                 "sources": ",tx,",
                 "types": ",origin,phase-data,",
-                "nst": 38,
+                "nst": 26,
                 "dmin": 0.1,
-                "rms": 0.4,
+                "rms": 0.2,
                 "gap": 70,
                 "magType": "ml",
                 "type": "earthquake",
-                "title": "M 2.2 - 57 km S of Whites City, New Mexico"
+                "title": "M 2.1 - 57 km S of Whites City, New Mexico"
             },
             "geometry": {
                 "type": "Point",
                 "coordinates": [
-                    -104.361,
-                    31.653,
-                    6.0418
+                    -104.355,
+                    31.655,
+                    6.0999
                 ]
             },
             "id": "tx2026dvneuh"

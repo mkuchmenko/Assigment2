@@ -68,7 +68,7 @@ plt.bar(top_5_regions.index, top_5_regions.values, color='pink', edgecolor='blac
 plt.title('Топ-5 країн за кількістю землетрусів')
 plt.xlabel('Країна / Регіон')
 plt.ylabel('Кількість подій')
-plt.xticks(rotation=45) # Повертаємо назви, щоб вони не накладалися
+plt.xticks(rotation=45)
 plt.show()
 
 print("Висновок: Найчастіше землетруси трапляються магнітуди 4.4-4.7\nНайпопулярніший регіон для землетрусів: Аляска")
